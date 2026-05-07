@@ -1,106 +1,228 @@
-<p align="center">
-  <img src="bb.jpg" alt="Subhadip Mondal - Full Stack Developer & Tech Innovator" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+Real-World+Projects;Exploring+Cloud+%26+Backend;Learning+AI+%26+Machine+Learning;Turning+Ideas+Into+Code" alt="Typing Animation" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/subhadip--mondal/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/subhadipmondal99">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-## 👨‍💻 About Me
-
-I am a passionate **B.Tech CSE student** (with a Diploma in CST) dedicated to software development, cloud architecture, and emerging technologies. I love transforming complex problems into elegant, efficient, and user-friendly solutions.
-
-* 🎓 **Education:** B.Tech in Computer Science & Engineering | Diploma in CST
-* 🔭 **Currently building:** Real-world Web Applications
-* 🌱 **Currently learning:** AWS Cloud Architecture & Advanced Backend Development
-* 🤖 **Exploring:** The fascinating world of Artificial Intelligence & Machine Learning
-* 💬 **Ask me about:** Frontend development, Python, and tech trends
-
----
-
-## 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,python,c,mysql,firebase,aws,git,github,vscode,androidstudio&perline=6" alt="Tech Stack" />
-  </a>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-* 🔗 **[Qroo](https://qroo-eta.vercel.app/)** — A full-stack Educational Management System featuring secure SHA-256 QR attendance verification, Cloudinary-integrated assignment uploads, and real-time analytics using Firebase and Chart.js.
-* ⏱️ **[Focus Clock App](https://focuse-clock.vercel.app/)** — A web-based productivity tool designed to help users manage work sessions and maintain focus effectively.
-* 🎵 **[Music Playlist Website](https://vibes-by-subhadip.vercel.app/)** — A dynamic web application for curating, organizing, and playing your favorite music tracks.
-* 🌦️ **Weather App** — A real-time weather forecasting application built using API integrations to fetch live climatic data.
-* 🎓 **College Compass** — A comprehensive digital platform assisting students with college-related resources, updates, and navigation.
-
----
-
-## 📊 GitHub Analytics
-
 <div align="center">
-  <table border="0" style="background-color: transparent;">
-    <tr style="border: none; background-color: transparent;">
-      <td style="border: none; background-color: transparent;">
-        <img src="https://github-readme-stats.vercel.app/api?username=subhadipmondal99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-      </td>
-      <td style="border: none; background-color: transparent;">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhadipmondal99&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
+
+<img src="bb.jpg" width="100%" />
+
+<br><br>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=F7C14D&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;B.Tech+CSE+Student;AI+%26+Machine+Learning+Enthusiast;Building+Smart+Solutions;Welcome+To+My+GitHub+Profile"/>
+
+<br>
+
+<img src="https://img.shields.io/github/followers/subhadipmondal99?style=for-the-badge&color=F7C14D&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/stars/subhadipmondal99?style=for-the-badge&color=F7C14D&labelColor=0D1117"/>
+<img src="https://komarev.com/ghpvc/?username=subhadipmondal99&style=for-the-badge&color=F7C14D"/>
+
 </div>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=subhadipmondal99&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=subhadipmondal99&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Activity Graph" />
-</p>
+# 👨‍💻 About Me
 
----
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-## 🏆 Achievements & Certifications
+Name: Subhadip Mondal
+Location: West Bengal, India
+Education:
+  - Diploma in Computer Science & Technology
+  - B.Tech in Computer Science & Engineering
 
-**💼 Experience & Hackathons**
-* 🏅 **INNOV8 2.0 Hackathon** — *Budge Budge Institute of Technology (BBIIT)* | Collaborated in a 4-day inter-college hackathon developing innovative problem-solving ideas.
-* 🏅 **AI & ML Internship** — *YBI Foundation* | Deepened understanding of AI/ML concepts and strengthened Python skills using Pandas for data analysis.
-* 🏅 **AWS Cloud Training & Internship** — *DH Technologies* | Gained foundational knowledge and practical training in Cloud Computing, AWS, and Linux.
-* 🏅 **Google Arcade Program** — Actively participated and honed cloud computing and problem-solving skills.
+Current Focus:
+  - Full Stack Development
+  - Firebase & Backend
+  - Artificial Intelligence
+  - Machine Learning
+  - Cloud Computing
 
-**📜 Licenses & Certifications**
-* 🎖️ **[Flutter & Dart Essentials: Build Mobile Apps like a Pro](https://www.udemy.com/certificate/UC-38d53f2d-96d9-46e4-b0fb-956ce17b2442/)** — *Udemy (Apr 2026)* | 50-hour comprehensive course on building cross-platform apps and UI design. 
-* 🎖️ **[AI Agents for Everyone & AI Bootcamp](https://www.udemy.com/certificate/UC-4633d6ca-7583-4f71-890a-dd4e98a95f78/)** — *Udemy (Apr 2026)* | Completed 100+ hands-on labs focusing on AI agents and real-world applications.
-* 🎖️ **[Gemini for Data Scientists and Analysts](https://www.skills.google/public_profiles/440d6b9c-5274-4fcf-af4a-067c2d1c4b80/badges/16259269?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share)** — *Google (Jun 2025)* | Skills Badge.
-* 🎖️ **[Start Your Trailblazer Journey & Developer Quest](https://www.linkedin.com/in/subhadip--mondal/details/certifications/)** — *Salesforce (Jun 2025)* 
-* 🎖️ **[API Development Using Spring Boot](https://www.linkedin.com/in/subhadip--mondal/details/certifications/)** — *DH Technologies (Oct 2023)*
+Goal:
+  Become a Software Engineer
 
----
+<br>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Quote" />
-</p>
+* 🚀 Passionate about Web Development
+* ☁️ Learning AWS & Cloud Technologies
+* 🤖 Exploring Artificial Intelligence & ML
+* 🎨 Love creating modern UI/UX
+* 📚 Constantly learning new technologies
+* 💡 Building real-world projects
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=subhadipmondal99&label=Profile%20Views&color=00F7FF&style=flat-square" alt="Profile Views" />
-</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer" alt="Footer" />
-</p>
+# ⚡ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,c,cpp,mysql,mongodb,firebase,aws,git,github,vscode,figma,androidstudio&theme=dark"/>
+
+</div>
+
+
+# 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+## 🎓 Qroo
+
+Smart Educational Management System
+
+✨ Features:
+
+* QR Attendance
+* Firebase Auth
+* Assignment Upload
+* Analytics Dashboard
+
+</td>
+
+<td width="50%">
+
+## 🎵 VibesBy Subhadip
+
+Modern Music Playlist Website
+
+✨ Features:
+
+* Beautiful UI
+* Music Player
+* Responsive Design
+* Dynamic Experience
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+## 🌦️ Weather App
+
+Live Weather Forecast Website
+
+✨ Features:
+
+* Real-time Weather API
+* Hourly Forecast
+* Dynamic Interface
+
+</td>
+
+<td width="50%">
+
+## ⏱️ Focus Clock
+
+Productivity Timer Application
+
+✨ Features:
+
+* Focus Sessions
+* Minimal UI
+* Productivity Tracking
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=subhadipmondal99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F7C14D&icon_color=F7C14D"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=subhadipmondal99&theme=tokyonight&hide_border=true&background=0D1117&stroke=F7C14D&ring=F7C14D&fire=F7C14D"/>
+
+<br><br>
+
+<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=subhadipmondal99&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=F7C14D&line=F7C14D&point=FFFFFF"/>
+
+</div>
+
+
+# 🏆 Achievements
+
+<div align="center">
+
+🥇 Participated in INNOV8 2.0 Hackathon
+☁️ Completed AWS Cloud Internship
+🤖 Completed AI & ML Internship
+🎮 Participated in Google Arcade Program
+📜 Multiple Certifications in AI & Development
+
+</div>
+
+
+
+# 📜 Certifications
+
+<details>
+<summary>✨ Click To View Certifications</summary>
+
+<br>
+
+* 🎖️ Flutter & Dart Essentials — Udemy
+* 🎖️ AI Agents for Everyone — Udemy
+* 🎖️ Gemini for Data Scientists — Google
+* 🎖️ Salesforce Trailblazer Journey — Salesforce
+* 🎖️ API Development Using Spring Boot — DH Technologies
+
+</details>
+
+
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/subhadipmondal99">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/subhadip--mondal/">
+<img src="https://img.shields.io/badge/LinkedIn-F7C14D?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+
+<a href="mailto:your-email@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/subhadipmondal99/subhadipmondal99/output/snake.svg" alt="Snake animation" />
+
+</div>
+
+
+
+# ⚡ GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=subhadipmondal99&theme=algolia&no-frame=true&margin-w=10&row=1"/>
+
+</div>
+
+
+
+# 💭 Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+
+
+<div align="center">
+
+# 💛 "Building scalable solutions with clean code and smart ideas."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:F7C14D,100:0D1117"/>
+
+</div>
